@@ -1,0 +1,24 @@
+name: Bug report
+description: Report a VenPhysics issue
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and expected behavior.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Minecraft / NeoForge / VenPhysics versions
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or test output
+    validations:
+      required: false
